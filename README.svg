@@ -70,7 +70,5 @@
     <text x="50%" y="100" font-size="64" font-weight="500" fill="rgb(230,237,243)"
       dominant-baseline="middle">PeterH3G</text>
     <text x="50%" y="152" font-size="24" fill="rgb(132,141,151)" dominant-baseline="middle"><tspan fill="rgb(248,81,73)">A</tspan>lways <tspan fill="rgb(63,185,80)">B</tspan>e <tspan fill="rgb(88,166,255)">C</tspan>oding</text>
-    <!-- credo: the motto's initials spelled out -->
-    <text x="50%" y="178" font-size="16" fill="rgb(110,118,129)" dominant-baseline="middle">Simple as <tspan fill="rgb(248,81,73)">A</tspan><tspan fill="rgb(63,185,80)">B</tspan><tspan fill="rgb(88,166,255)">C</tspan></text>
   </g>
 </svg>
