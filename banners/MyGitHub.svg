@@ -1,0 +1,75 @@
+<svg class="header-art" width="1280" height="250" viewBox="0 0 1280 250"
+  xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">MyGitHub — All Code Inside</title>
+  <desc id="desc">MyGitHub banner with &lt;Thinkerer /&gt; below the title: Always in red on the left, Be in green at the local core, and Coding in blue on the right, over a constellation background.</desc>
+
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="rgb(13, 17, 23)" />
+      <stop offset="80%" stop-color="rgb(1, 4, 9)" />
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="250" rx="8" ry="8" fill="url(#bgGrad)" stroke="rgba(132,141,151,0.12)" />
+
+  <!-- faint background network (left) -->
+  <g stroke="rgb(132,141,151)" stroke-opacity="0.13">
+    <line x1="90" y1="62" x2="158" y2="168" />
+    <line x1="90" y1="62" x2="58" y2="150" />
+    <line x1="58" y1="150" x2="158" y2="168" />
+    <line x1="158" y1="168" x2="262" y2="200" />
+  </g>
+  <g fill="rgb(132,141,151)" fill-opacity="0.28">
+    <circle cx="90" cy="62" r="2.5" />
+    <circle cx="58" cy="150" r="2" />
+    <circle cx="158" cy="168" r="3" />
+    <circle cx="262" cy="200" r="2" />
+    <circle cx="480" cy="26" r="1.8" />
+    <circle cx="800" cy="30" r="1.8" />
+  </g>
+
+  <!-- faint background network (right) -->
+  <g stroke="rgb(132,141,151)" stroke-opacity="0.13">
+    <line x1="1190" y1="62" x2="1122" y2="168" />
+    <line x1="1190" y1="62" x2="1222" y2="150" />
+    <line x1="1222" y1="150" x2="1122" y2="168" />
+    <line x1="1122" y1="168" x2="1018" y2="200" />
+  </g>
+  <g fill="rgb(132,141,151)" fill-opacity="0.28">
+    <circle cx="1190" cy="62" r="2.5" />
+    <circle cx="1222" cy="150" r="2" />
+    <circle cx="1122" cy="168" r="3" />
+    <circle cx="1018" cy="200" r="2" />
+  </g>
+
+  <!-- connectors: Always / Be / Coding converge on the core -->
+  <path d="M 214 108 L 628 184" fill="none" stroke="rgb(248,81,73)" stroke-opacity="0.35" stroke-width="1.2" />
+  <path d="M 1066 108 L 652 184" fill="none" stroke="rgb(88,166,255)" stroke-opacity="0.35" stroke-width="1.2" />
+
+  <!-- Always node (left, red) -->
+  <circle cx="200" cy="105" r="14" fill="rgb(248,81,73)" fill-opacity="0.15" />
+  <circle cx="200" cy="105" r="5.5" fill="rgb(248,81,73)" />
+  <text x="200" y="142" font-size="14" fill="rgb(248,81,73)" fill-opacity="0.85" text-anchor="middle"
+    font-family="Hack, ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">Always</text>
+
+  <!-- Coding node (right, blue) -->
+  <circle cx="1080" cy="105" r="14" fill="rgb(88,166,255)" fill-opacity="0.15" />
+  <circle cx="1080" cy="105" r="5.5" fill="rgb(88,166,255)" />
+  <text x="1080" y="142" font-size="14" fill="rgb(88,166,255)" fill-opacity="0.85" text-anchor="middle"
+    font-family="Hack, ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">Coding</text>
+
+  <!-- Be core (center, green) -->
+  <circle cx="640" cy="186" r="12" fill="rgb(63,185,80)" fill-opacity="0.15" />
+  <circle cx="640" cy="186" r="5" fill="rgb(63,185,80)" />
+  <text x="640" y="216" font-size="13" fill="rgb(63,185,80)" text-anchor="middle"
+    font-family="Hack, ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">Be</text>
+
+  <!-- title -->
+  <g font-family="Hack, ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
+    text-anchor="middle">
+    <text x="50%" y="82" font-size="52" font-weight="400" letter-spacing="-2" fill="rgb(230,237,243)"
+      dominant-baseline="middle">MyGitHub</text>
+    <text x="50%" y="132" font-size="30" fill="rgb(132,141,151)"
+      dominant-baseline="middle">&lt;Thinkerer /&gt;</text>
+  </g>
+</svg>
